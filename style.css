@@ -22,6 +22,15 @@ h5{
     line-height: normal;
     text-transform: capitalize;
 }
+a{
+    color: #2B2C34;
+    text-align: right;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: capitalize;
+}
 h6{
     color: #2B2C34;
     font-size: 16px;
@@ -412,6 +421,14 @@ footer hr{
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+}
+.footer-menu a{
+    color: #2B2C34;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: none;
 }
 .footer-menu div h3{
     margin-bottom: 25px;
